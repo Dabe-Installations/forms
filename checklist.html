@@ -127,13 +127,20 @@ select,input[type=text],textarea{border:1px solid var(--line);border-radius:12px
 .done button#again{background:#fff;color:var(--green);border:1.5px solid var(--line)}
 .pv{border-radius:12px}
 .sig{position:relative}.sig canvas{display:block;width:100%;height:190px;border:1.5px dashed #b9b9b0;border-radius:12px;background:#fff;touch-action:none}.sig .sc{position:absolute;right:8px;top:8px;width:auto!important;flex:none;min-height:0;padding:6px 12px;font-size:13px;border-radius:8px;border:1px solid #dcdcd6;background:#fafaf7;color:#6b6b66}.sig .sl{position:absolute;left:14px;bottom:30px;right:14px;border-top:1px solid #dcdcd6;pointer-events:none}.sig .sh{position:absolute;left:14px;bottom:8px;font-size:12px;color:#9a9a94;pointer-events:none}.pg2back{display:inline-block;margin:14px 16px 0;background:none;border:0;color:var(--green);font-weight:700;font-size:15px;padding:6px 0}
+.gnote{margin:0 4px 12px;padding:0 0 0 18px;position:relative;font-size:14px;line-height:1.45;color:var(--mute);text-align:left;font-style:italic}.gnote:not(.warn)::before{content:"*";position:absolute;left:4px;top:0;color:var(--green);font-weight:800;font-style:normal}
+.gnote.warn{margin:4px 4px 14px;padding:10px 12px;background:#fff4cc;border-left:3px solid #e0a800;border-radius:8px;color:#4a3a00;font-weight:700;font-style:normal}
+input[type=date]{width:100%;padding:12px 10px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:16px;background:#fff;color:inherit;min-height:48px}
+body.gib .sec{display:flex;align-items:center;gap:12px;font:800 24px/1.1 'Barlow Condensed',sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--green);margin:30px 4px 12px;padding:0;text-align:left}body.gib .sec::after{content:"";flex:1;min-width:24px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--green),rgba(26,107,90,0))}body.gib .ph{flex-direction:column;align-items:stretch}body.gib .ph .pr{display:flex;gap:10px;align-items:center}body.gib .ph .pd{flex:1;min-width:0}body.gib .ph .pd input{width:100%;padding:10px;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-size:16px;background:#fff;color:inherit;min-height:44px;display:block}body.gib .pst{display:block;font-size:12px;margin-top:4px;color:var(--mute)}body.gib .pst.ok{color:var(--green);font-weight:700}body.gib .pst.bad{color:var(--red);font-weight:700}body.gib .ph .add{width:100%;height:56px;flex-direction:row;gap:8px;font-size:15px;font-weight:700}body.gib .skipb{display:block;width:calc(100% - 8px);margin:0 4px 12px;min-height:48px;padding:10px 14px;border:1.5px dashed var(--green);border-radius:12px;background:#fff;color:var(--green);font:700 15px Figtree,system-ui,sans-serif;text-align:center}body.gib .skipb.on{border-style:solid;background:var(--green);color:#fff}body.gib .skipl{background:none;border:0;padding:0;margin:0;font:inherit;font-style:normal;font-weight:700;color:var(--green);text-decoration:underline;cursor:pointer;min-height:0}body.gib .nsr{display:flex;gap:8px;align-items:stretch}body.gib .nsr input{flex:1;min-width:0}body.gib .nsr input:disabled{color:var(--mute);font-style:italic;background:#eef2f0}body.gib .nsb{flex:none;width:auto;min-height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--mute);font:700 13px Figtree,system-ui,sans-serif;white-space:nowrap}body.gib .nsb.on{background:var(--green);border-color:var(--green);color:#fff}body.gib .nsp{display:flex;justify-content:flex-end;margin-top:8px}body.gib .pdl{display:block;font-size:12px;font-weight:700;color:var(--ink,#2b2b2b);margin:0 0 4px}body.gib .cmt{display:block;background:none;border:0;padding:14px 0 0;margin:0;min-height:0;width:auto;font:400 12.5px Figtree,system-ui,sans-serif;color:var(--green);text-decoration:none;text-align:left;cursor:pointer}body.gib .cmb{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);padding-bottom:2px}body.gib .cmb textarea{min-height:70px;margin-bottom:8px}body.gib .cmt span{text-decoration:underline}body.gib .ph .pd input.need{border-color:var(--red);background:#fdecea;box-shadow:0 0 0 1px var(--red)}body.gib .ph .pd input.need::placeholder{color:var(--red)}body.gib .ph .add.addn{flex:1;min-width:0;height:auto;min-height:64px;flex-direction:column;gap:2px;padding:8px 10px;text-align:center}body.gib .ph .add.addn span{display:flex;align-items:center;gap:6px}body.gib .ph .add.addn small{font-size:11.5px;font-weight:500;color:var(--mute);line-height:1.3}body.gib .cmx{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .4s cubic-bezier(.4,0,.2,1),opacity .3s ease}body.gib .cmw.open .cmx{grid-template-rows:1fr;opacity:1}body.gib .cmi{overflow:hidden;min-height:0;padding:0 5px 5px;margin:0 -5px -5px}
+@media (prefers-reduced-motion:reduce){body.gib .cmx{transition:none}}body.gib #tlog{text-align:left;margin:0 0 20px}body.gib #tlog h3{font:800 18px 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--green);margin:0 0 4px}body.gib #tlog p{font-size:13px;margin:0 0 8px}body.gib #tlog table{width:100%;border-collapse:collapse;font-size:12.5px}body.gib #tlog th,body.gib #tlog td{border-bottom:1px solid var(--line);padding:5px 4px;text-align:left;vertical-align:top}body.gib #tlog td+td,body.gib #tlog th+th{white-space:nowrap;text-align:right}
+body.gib .info{border:0;padding:0;background:none}body.gib .shc{background:#eef6f3;border-radius:14px;padding:12px 14px}body.gib .shh{display:flex;justify-content:space-between;align-items:center;margin:0 0 8px}body.gib .shh span{font:800 13px 'Barlow Condensed',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--green)}body.gib .shh b{font:800 18px 'Barlow Condensed',sans-serif;color:var(--green)}body.gib .shg{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;font-size:14px;line-height:1.35}body.gib .shg small{display:block;font-size:11px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}body.gib .shg .w{grid-column:1/-1}body.gib .auto{display:inline-block;margin-left:4px;font-size:11px;font-weight:700;color:var(--green);background:#e2efec;border-radius:6px;padding:1px 6px;vertical-align:2px}body.gib .pvs{display:flex;align-items:center;gap:8px;margin-top:8px;font-weight:700;font-size:13px}body.gib .pvs select{flex:1;padding:8px;border-radius:8px;border:1px solid #e3c35a;font-size:14px;background:#fff;min-height:40px}
+.pvb{max-width:620px;margin:10px auto 0;padding:0 16px}.pvb div{background:#fff4cc;border:1px solid #e3c35a;color:#5a4500;padding:9px 12px;font-size:14px;font-weight:600;border-radius:10px}
 </style></head><body>
 <div class="wrap">
 <header class="appbar"><div class="appbar-in"><img src="https://dabe-installations.github.io/shift-timesheet/dabe-mark.png" alt="Dabe Installations" onerror="this.outerHTML='<span class=wm>DABE</span>'"><div class="who"><div><small id="whoT">Store Report</small><b id="whoN">Installer</b></div><div class="av" id="whoA">D</div></div></div></header>
 <section class="hello"><div class="hello-in"><a class="backl" id="backl" href="index.html" hidden>&larr; Back to my runs</a><div class="kick" id="kick">Store Report</div><h1 id="ttl">Shark Beauty Updates</h1><p id="hsub"></p></div></section>
 <div id="main">
  <div class="store">
-  <div><label for="prj">Project</label><select id="prj"><option value="beauty">Shark Beauty Updates</option><option value="coffee">Shark Coffee Upgrade</option><option value="audit">Shark Power Audit</option><option value="cryo">Cryo Glow and Facial Topper</option><option value="floor">Shark Floorcare JB</option></select></div>
+  <div><label for="prj">Project</label><select id="prj"><option value="beauty">Shark Beauty Updates</option><option value="coffee">Shark Coffee Upgrade</option><option value="audit">Shark Power Audit</option><option value="cryo">Cryo Glow and Facial Topper</option><option value="floor">Shark Floorcare JB</option><option value="gibson">Gibson's Job Checklist</option></select></div>
   <div><label for="ret">Retailer</label><select id="ret"><option value="">Loading stores…</option></select></div>
   <div><label for="plc">Store</label><select id="plc" disabled><option value="">Choose a retailer first</option></select></div>
   <div class="info" id="info"></div>
@@ -250,7 +257,7 @@ var QA=[
 {id:225,t:'Any additional comments?',type:'text',long:1}
 ];
 var Q=QB,PROJ="beauty";
-function projKey(n){n=String(n||"");return /floor|wet ?& ?dry/i.test(n)?"floor":/cryo|topper/i.test(n)?"cryo":/power audit/i.test(n)?"audit":/coffee/i.test(n)?"coffee":"beauty"}
+function projKey(n){n=String(n||"");return /gibson/i.test(n)?"gibson":/floor|wet ?& ?dry/i.test(n)?"floor":/cryo|topper/i.test(n)?"cryo":/power audit/i.test(n)?"audit":/coffee/i.test(n)?"coffee":"beauty"}
 function inProj(s){if(PROJ==="floor")return s.kind==="JB"||/test/i.test(s.store)||projKey(s.project)==="floor";if(PROJ==="audit")return s.kind==="TGG"&&projKey(s.project)==="coffee";return projKey(s.project)===PROJ&&(PROJ!=="beauty"||!s.project||/beauty/i.test(s.project))}
 
 // Cryo Glow and Facial Topper (Shark Phase 3). Questions from Mills AuditMe 'Shark Beauty Installation'.
@@ -356,8 +363,163 @@ var QF=[
 {id:497,sec:'Store manager sign-off',t:'Store manager name',type:'text',req:1,page:2},
 {id:498,sec:'Store manager sign-off',t:'Store manager signature',type:'sign',req:1,page:2}
 ];
-var PROJECTS={beauty:{name:"Shark Beauty Updates",q:QB},coffee:{name:"Shark Coffee Upgrade",q:QC},cryo:{name:"Cryo Glow and Facial Topper",q:QG,signoff:1},floor:{name:"Shark Floorcare JB",q:QF,signoff:1},audit:{name:"Shark Power Audit",q:QA,kick:"Power Audit",guide:"https://drive.google.com/file/d/1Zhn4xHjvQpsVkOUcLEy67JwDIbyVfWmR/view?usp=sharing"}};
-function setHead(){$("ttl").textContent=PROJECTS[PROJ].name;$("kick").textContent=PROJECTS[PROJ].kick||"Store Report"}
+
+// Gibson's Job Checklist (Gibson Retail Solutions installer checklist, Dec 2026). Wording kept as in Gibson's PDF.
+var DN=['Done','Not done'];
+function gi(id,sec,t,x){var o={id:id,sec:sec,t:t,type:'dn',req:1};for(var k in (x||{}))o[k]=x[k];return [o,{id:id+1000,t:'Why not?',type:'text',parent:id,when:'Not done',req:o.req}]}
+function gsec(id,sec,items,x){var r=[];items.forEach(function(t,i){r=r.concat(gi(id+i,sec,t,x))});return r}
+function gyn(id,sec,t,x){var o={id:id,sec:sec,t:t,type:'yn',req:1};for(var k in (x||{}))o[k]=x[k];return o}
+function gprod2(id,sec,list){var W='Yes, complete this section';var head={id:id,sec:sec,t:'Is '+sec.toLowerCase()+' part of this job?',type:'choice',opts:[W,'N/A'],req:1,nocm:1};var r=[head];
+  list.forEach(function(it){var o=gyn(it.id,sec,it.t,{parent:id,when:W,top:1,inv:it.inv});r.push(o);
+    if(it.yesPhoto)r.push({id:it.id+3000,t:it.yesPhoto,type:'photo',parent:it.id,when:'Yes',req:1});
+    if(!it.inv&&!it.noWhy)r.push({id:it.id+1000,t:'Why not?',type:'text',parent:it.id,when:'No',req:1})});return r}
+function gprod(id,sec,items){var head={id:id,sec:sec,t:'Is '+sec.toLowerCase()+' part of this job?',type:'choice',opts:['Yes, complete this section','N/A'],req:1,nocm:1};
+  return [head].concat(gsec(id+1,sec,items,{parent:id,when:'Yes, complete this section',top:1}))}
+var QGB=[].concat(
+[{id:600,sec:'Job details',t:'Complete for each installation and return with handover photos.',type:'info'},
+ {id:601,sec:'Job details',t:'Customer / store',type:'text',req:1,ns:1},
+ {id:602,sec:'Job details',t:'Job / purchase order number',type:'text',req:1,ns:1},
+ {id:603,sec:'Job details',t:'Site address',type:'text',req:1,ns:1},
+ {id:604,sec:'Job details',t:'Installation date',type:'text',date:1,req:1,ns:1},
+ {id:605,sec:'Job details',t:'Lead installer / company',type:'text',req:1,ns:1},
+ {id:606,sec:'Job details',t:'Gibson project contact',type:'text',req:1,ns:1},
+ {id:607,sec:'Job details',t:'Drawing revision',type:'photo',req:1,ns:1,hint:'Screenshot or take a photo of the drawing supplied to you.'},
+ {id:608,sec:'Job details',t:'Site contact / phone',type:'text',req:1,ns:1}],
+[{id:609,sec:'1. Before attending site (if applicable)',t:'Section not applicable',type:'skip'}],
+[
+ {id:610,sec:'1. Before attending site (if applicable)',t:'Have you confirmed the installation scope, approved drawings and product quantities?',type:'yn',unless:609},
+ {id:1610,t:'Why not?',type:'text',parent:610,when:'No'},
+ {id:611,sec:'1. Before attending site (if applicable)',t:'Have you confirmed the delivery date, installation time and site contact?',type:'yn',unless:609},
+ {id:1611,t:'Why not?',type:'text',parent:611,when:'No'},
+ {id:612,sec:'1. Before attending site (if applicable)',t:'Have you checked access, loading areas, parking and working-hour restrictions?',type:'yn',unless:609},
+ {id:1612,t:'Why not?',type:'text',parent:612,when:'No'},
+ {id:613,sec:'1. Before attending site (if applicable)',t:'Have you confirmed the required site inductions, permits and safety documentation?',type:'yn',unless:609},
+ {id:1613,t:'Why not?',type:'text',parent:613,when:'No'},
+ {id:614,sec:'1. Before attending site (if applicable)',t:'Have you confirmed the tools, handling equipment, fixings and PPE required for the job?',type:'yn',unless:609},
+ {id:1614,t:'Why not?',type:'text',parent:614,when:'No'},
+ {id:615,sec:'1. Before attending site (if applicable)',t:'Have you confirmed any electrical work with a licensed electrician?',type:'yn',unless:609},
+ {id:1615,t:'Why not?',type:'text',parent:615,when:'No'}],
+[{id:620,sec:'2. Delivery and site inspection',t:'Have you checked delivered products against the packing list?',type:'yn',req:1},
+ {id:1620,t:'Why not?',type:'text',parent:620,when:'No',req:1},
+ {id:621,t:'Photo of the packing list (all packing slips from all pallets)',type:'photo',parent:620,when:'Yes',req:1,hint:'Add every packing slip, from every pallet.'},
+ {id:622,t:'Photo of all the pallets',type:'photo',parent:620,when:'Yes',req:1},
+ {id:623,sec:'2. Delivery and site inspection',t:'Is there any damaged, incorrect or missing item before installation?',type:'yn',req:1,inv:1},
+ {id:1623,t:'What item?',type:'text',parent:623,when:'Yes',req:1},
+ {id:2623,t:'Photo of the damaged, incorrect or missing item',type:'photo',parent:623,when:'Yes',req:1},
+ {id:624,sec:'2. Delivery and site inspection',t:'Have you checked site measurements against approved drawings?',type:'yn',req:1},
+ {id:625,sec:'2. Delivery and site inspection',t:'Have you checked floor levels, wall conditions and fixing surfaces?',type:'yn',req:1},
+ {id:1625,t:'Is there any damage or anything that would stop us from doing the job?',type:'yn',parent:625,when:'Yes',req:1,inv:1},
+ {id:2625,t:'Photo of the damage or problem',type:'photo',parent:1625,when:'Yes',req:1},
+ {id:626,sec:'2. Delivery and site inspection',t:'Have you confirmed fixture positions, customer access and required clearances?',type:'yn',req:1},
+ {id:627,sec:'2. Delivery and site inspection',t:'Have you checked for concealed services before drilling or fixing?',type:'yn',req:1},
+ {id:628,sec:'2. Delivery and site inspection',t:'Have you protected floors, walls and existing fittings?',type:'yn',req:1},
+ {id:630,sec:'2. Delivery and site inspection',t:'Have you isolated the work area from customers and other trades?',type:'yn',req:1}],
+[{id:629,sec:'2. Delivery and site inspection',t:'Stop and contact Gibson if site conditions or dimensions prevent installation to the approved design.',type:'info',warn:1}],
+[
+ {id:631,sec:'3. Assembly and fixing',t:'Have you assembled products according to Gibson instructions and approved drawings?',type:'yn',req:1},
+ {id:1631,t:'Why not?',type:'text',parent:631,when:'No',req:1},
+ {id:2631,t:'Photo',type:'photo',parent:631,when:'No',req:1},
+ {id:632,sec:'3. Assembly and fixing',t:'Have you used the specified components, hardware and fixings?',type:'yn',req:1},
+ {id:1632,t:'Why not?',type:'text',parent:632,when:'No',req:1},
+ {id:2632,t:'Photo',type:'photo',parent:632,when:'No',req:1},
+ {id:633,sec:'3. Assembly and fixing',t:'Have you checked uprights, frames and bays are level, plumb and aligned?',type:'yn',req:1},
+ {id:1633,t:'Why not?',type:'text',parent:633,when:'No',req:1},
+ {id:2633,t:'Photo',type:'photo',parent:633,when:'No',req:1},
+ {id:634,sec:'3. Assembly and fixing',t:'Have you installed bracing, connectors and locking devices where specified?',type:'yn',req:1},
+ {id:3634,t:'Take a photo of one of the devices.',type:'photo',parent:634,when:'Yes',req:1},
+ {id:1634,t:'Why not?',type:'text',parent:634,when:'No',req:1},
+ {id:2634,t:'Photo',type:'photo',parent:634,when:'No',req:1},
+ {id:635,sec:'3. Assembly and fixing',t:'Have you secured fixtures to suitable surfaces as specified?',type:'yn',req:1},
+ {id:3635,t:'Take a photo of one of the fixings.',type:'photo',parent:635,when:'Yes',req:1},
+ {id:1635,t:'Why not?',type:'text',parent:635,when:'No',req:1},
+ {id:2635,t:'Photo',type:'photo',parent:635,when:'No',req:1},
+ {id:636,sec:'3. Assembly and fixing',t:'Have you fitted shelves, brackets and accessories fully into position?',type:'yn',req:1},
+ {id:1636,t:'Why not?',type:'text',parent:636,when:'No',req:1},
+ {id:2636,t:'Photo',type:'photo',parent:636,when:'No',req:1},
+ {id:637,sec:'3. Assembly and fixing',t:'Have you checked stability and confirmed required anchoring before loading?',type:'yn',req:1},
+ {id:1637,t:'Why not?',type:'text',parent:637,when:'No',req:1},
+ {id:2637,t:'Photo',type:'photo',parent:637,when:'No',req:1},
+ {id:638,sec:'3. Assembly and fixing',t:'Have you checked for sharp edges, exposed fixings and loose components?',type:'yn',req:1},
+ {id:1638,t:'Why not?',type:'text',parent:638,when:'No',req:1},
+ {id:2638,t:'Photo',type:'photo',parent:638,when:'No',req:1},
+ {id:639,sec:'3. Assembly and fixing',t:'Have you obtained Gibson approval before modifying products or substituting components?',type:'yn',req:1},
+ {id:1639,t:'Why not?',type:'text',parent:639,when:'No',req:1},
+ {id:2639,t:'Photo',type:'photo',parent:639,when:'No',req:1}],
+[{id:640,sec:'4. Product-specific checks',t:'Complete applicable sections. Mark unused sections N/A.',type:'info'}],
+gprod2(641,'Shelving, gondolas and display fixtures',[
+ {id:642,t:'Have you confirmed bay layout, shelf heights and depths match the drawings?'},
+ {id:643,t:'Have you checked shelf brackets, retaining clips and back panels are secure?'},
+ {id:644,t:'Have you fitted ticket strips, product stops and dividers where supplied?',yesPhoto:'Photo of the ticket strips, product stops and dividers'},
+ {id:645,t:'Have you confirmed load ratings and loading guidance are available for handover?'}]),
+gprod2(650,'Glass, acrylic and doors',[
+ {id:651,t:'Is there any crack, chip or scratch on the panels?',inv:1,yesPhoto:'Photo of the crack, chip or scratch'},
+ {id:652,t:'Have you fitted seals, packers and protective components where specified?'},
+ {id:653,t:'Have you checked door alignment, travel and clearance?'},
+ {id:654,t:'Have you tested hinges, runners, handles, locks and gas struts where fitted?'},
+ {id:655,t:'Have you confirmed doors open, close and lock without binding?'}]),
+gprod2(660,'Lighting and powered displays',[
+ {id:661,t:'Have you checked light bars, channels and drivers are securely mounted?'},
+ {id:662,t:'Have you routed cables neatly and protected them from pinching or moving parts?'},
+ {id:663,t:'Have you confirmed the specified lighting colour and cable finish?'},
+ {id:664,t:'Have you confirmed electrical connections and testing by the appropriate licensed trade?',noWhy:1},
+ {id:665,t:'Have you tested all lights, switches and powered components?',yesPhoto:'Photo of the lights and powered components working'}]),
+gprod2(670,'Mobile fixtures',[
+ {id:671,t:'Have you checked castors are securely fitted?'},
+ {id:672,t:'Have you tested movement and all castor brakes?'},
+ {id:673,t:'Have you checked stability in the intended operating position?'}]),
+gprod2(680,'Signage, pelmets and kickboards',[
+ {id:681,t:'Have you confirmed signage position, orientation and artwork?'},
+ {id:682,t:'Have you checked panels, pelmets and kickboards are aligned and secure?',yesPhoto:'Photo of the panels, pelmets and kickboards'},
+ {id:683,t:'Have you checked removable panels remain accessible for servicing?',yesPhoto:'Photo of the removable panels'},
+ {id:684,t:'Have you checked signage backing supports banners where specified?'}]),
+[
+ {id:691,sec:'5. Final inspection and clean-up',t:'Have you checked the completed installation against the approved scope?',type:'yn',req:1},
+ {id:4691,t:'Is it all completed?',type:'yn',parent:691,when:'Yes',req:1},
+ {id:5691,t:'What is not completed?',type:'text',parent:4691,when:'No',req:1},
+ {id:6691,t:'Photo of what is not completed',type:'photo',parent:4691,when:'No',req:1},
+ {id:1691,t:'Why not?',type:'text',parent:691,when:'No',req:1},
+ {id:692,sec:'5. Final inspection and clean-up',t:'Have you tightened and inspected all accessible connections?',type:'yn',req:1},
+ {id:1692,t:'Why not?',type:'text',parent:692,when:'No',req:1},
+ {id:693,sec:'5. Final inspection and clean-up',t:'Have you removed protective film where required?',type:'yn',req:1},
+ {id:3693,t:'Photo',type:'photo',parent:693,when:'Yes',req:1},
+ {id:1693,t:'Why not?',type:'text',parent:693,when:'No',req:1},
+ {id:694,sec:'5. Final inspection and clean-up',t:'Have you cleaned products using suitable cleaning methods?',type:'yn',req:1},
+ {id:1694,t:'Why not?',type:'text',parent:694,when:'No',req:1},
+ {id:695,sec:'5. Final inspection and clean-up',t:'Have you removed packaging, waste and unused fixings?',type:'yn',req:1},
+ {id:3695,t:'Photo',type:'photo',parent:695,when:'Yes',req:1},
+ {id:1695,t:'Why not?',type:'text',parent:695,when:'No',req:1},
+ {id:696,sec:'5. Final inspection and clean-up',t:'Have you checked surrounding surfaces for damage?',type:'yn',req:1},
+ {id:4696,t:'Have you found any damage?',type:'yn',parent:696,when:'Yes',req:1,inv:1},
+ {id:5696,t:'Photo of the damage',type:'photo',parent:4696,when:'Yes',req:1},
+ {id:1696,t:'Why not?',type:'text',parent:696,when:'No',req:1},
+ {id:697,sec:'5. Final inspection and clean-up',t:'Have you recorded outstanding work, defects and missing items?',type:'yn',req:1},
+ {id:3697,t:'Photo',type:'photo',parent:697,when:'Yes',req:1},
+ {id:1697,t:'Why not?',type:'text',parent:697,when:'No',req:1},
+ {id:698,sec:'5. Final inspection and clean-up',t:'Please add here the photos of the completed installation, key fixings and any defects.',type:'photo',req:1,min:1,hint:'Remember, there is no such thing as too many photos!'}],
+[
+ {id:700,sec:'6. Customer handover',t:'Have you demonstrated doors, locks, lighting, brakes and adjustable components?',type:'yn',req:1},
+ {id:1700,t:'Why not?',type:'text',parent:700,when:'No',req:1},
+ {id:701,sec:'6. Customer handover',t:'Have you explained load limits and safe use?',type:'yn',req:1},
+ {id:1701,t:'Why not?',type:'text',parent:701,when:'No',req:1},
+ {id:702,sec:'6. Customer handover',t:'Have you provided the cleaning, care and maintenance information supplied by Gibson?',type:'yn',req:1},
+ {id:1702,t:'Why not?',type:'text',parent:702,when:'No',req:1},
+ {id:703,sec:'6. Customer handover',t:'Have you identified outstanding items and confirmed the follow-up contact?',type:'yn',req:1},
+ {id:1703,t:'Why not?',type:'text',parent:703,when:'No',req:1},
+ {id:704,sec:'6. Customer handover',t:'Have you returned this checklist and completion photos to Gibson?',type:'yn',req:1},
+ {id:1704,t:'Why not?',type:'text',parent:704,when:'No',req:1}],
+[{id:710,sec:'Outstanding items / defects',t:'Item / defect, responsible person and target date',type:'text',long:1,ph:'Leave blank if not applicable'},
+ {id:711,sec:'Outstanding items / defects',t:'Installation status',type:'choice',opts:['Complete','Complete with outstanding items','Incomplete'],req:1},
+ {id:720,sec:'Installer sign-off',t:'Installer name',type:'text',req:1,page:2,fromBy:1},
+ {id:721,sec:'Installer sign-off',t:'Installer signature',type:'sign',req:1,page:2},
+ {id:722,sec:'Installer sign-off',t:'Date',type:'text',date:1,req:1,page:2,today:1},
+ {id:724,sec:'Customer sign-off',t:'No one on site',type:'skip',page:2,val:'No one on site',s0:'If no one from the customer is on site, ',s0l:'tap here: no one on site.',s1:'Marked as no one on site. ',s1l:'Tap here to undo.'},
+ {id:725,sec:'Customer sign-off',t:'Customer representative name',type:'text',req:1,page:2,unless:724},
+ {id:726,sec:'Customer sign-off',t:'Customer representative signature',type:'sign',req:1,page:2,unless:724},
+ {id:727,sec:'Customer sign-off',t:'Date',type:'text',date:1,req:1,page:2,today:1,unless:724},
+ {id:728,sec:'Customer sign-off',t:'Customer signature acknowledges handover and the recorded outstanding items. Use this checklist alongside applicable Gibson installation instructions, approved drawings and site safety requirements.',type:'info',page:2,unless:724}]
+);
+var PROJECTS={beauty:{name:"Shark Beauty Updates",q:QB},coffee:{name:"Shark Coffee Upgrade",q:QC},cryo:{name:"Cryo Glow and Facial Topper",q:QG,signoff:1},floor:{name:"Shark Floorcare JB",q:QF,signoff:1},gibson:{name:"Gibson's Job Checklist",q:QGB,signoff:1,nostore:1,kick:"Job Checklist"},audit:{name:"Shark Power Audit",q:QA,kick:"Power Audit",guide:"https://drive.google.com/file/d/1Zhn4xHjvQpsVkOUcLEy67JwDIbyVfWmR/view?usp=sharing"}};
+function setHead(){try{document.body.classList.toggle('gib',G())}catch(e){}$("ttl").textContent=PROJECTS[PROJ].name;$("kick").textContent=PROJECTS[PROJ].kick||"Store Report"}
 try{var _pp=new URLSearchParams(location.search).get("project");if(_pp){PROJ=projKey(_pp);Q=PROJECTS[PROJ].q}}catch(e){}
 // Every "Why?" box is required whenever it is showing.
 Q.forEach(function(q){if(q.t==='Why?')q.req=1});
@@ -396,14 +558,15 @@ function fillPlaces(g){
   $('plc').innerHTML=h;$('plc').disabled=false;
 }
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-var TEAM='';try{TEAM=(new URLSearchParams(location.search).get('team')||'').replace(/[^0-9]/g,'')}catch(e){} var SK='cl-stores'+(TEAM?'-t'+TEAM:''); function loadStores(){
+var TEAM='';try{TEAM=(new URLSearchParams(location.search).get('team')||'').replace(/[^0-9]/g,'')}catch(e){} var SK='cl-stores'+(TEAM?'-t'+TEAM:''); function loadStores(){if(window.PREVIEW){stores=[];start();if(nostore())startJob();return}
+  if(nostore()){start();startJob();}
   var cached=lsGet(SK);
   fetch(API+'?action=checklistStores'+(TEAM?'&team='+TEAM:'')).then(function(r){return r.json()}).then(function(j){
     if(!j.ok)throw new Error(j.error||'failed');
     lsSet(SK,JSON.stringify(j.stores));
-    stores=prep(j.stores);start();
+    stores=prep(j.stores);if(nostore())fillRetailers();else start();
   }).catch(function(){
-    if(cached){try{stores=prep(JSON.parse(cached));start();return}catch(e){}}
+    if(cached){try{stores=prep(JSON.parse(cached));if(nostore())fillRetailers();else start();return}catch(e){}}
     $('ret').innerHTML='<option value="">Could not load stores. Check your signal and reload.</option>';
   });
 }
@@ -449,16 +612,49 @@ function pick(i,keep){
   $('foot').style.display='block';
   render();
 }
+function G(){return PROJ==='gibson'}
+function nostore(){return !!PROJECTS[PROJ].nostore}
+function td(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+var SHIFT=null;
+function shiftFromRow(r){return {ref:r[0],date:r[1],start:r[2],end:r[3],workers:r[4],project:r[5],client:r[6],site:r[7],address:r[8],notes:r[9]}}
+function isoDate(s){var m=/(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(s||'');return m?m[3]+'-'+('0'+m[2]).slice(-2)+'-'+('0'+m[1]).slice(-2):''}
+function findContact(t){var m=/(?:contact|manager)[^:]*:?\s*([A-Z][a-z]+(?: [A-Z][a-z]+)?)[ ,:-]*((?:\+?61|0)[\d ]{8,12}\d)/i.exec(t||'');return m?m[1]+' '+m[2].trim():''}
+function loadShift(){var job='',u=null;try{u=new URLSearchParams(location.search);job=u.get('job')||''}catch(e){}
+  if(!window.SHIFTS){SHIFT=(u&&(job||u.get('site')))?{ref:job,date:u.get('date')||'',start:u.get('start')||'',end:u.get('end')||'',workers:u.get('crew')||'',project:u.get('pname')||'',client:u.get('client')||'',site:u.get('site')||'',address:u.get('addr')||'',notes:u.get('notes')||''}:null;return}
+  var rows=window.SHIFTS||[];job=window.JOBPICK||job;var r=rows.filter(function(x){return x[0]===job})[0]||rows[0];SHIFT=r?shiftFromRow(r):null}
+function fillFromShift(){if(!SHIFT)return;var s=SHIFT,first=String(s.workers||'').split(',')[0].trim();
+  var map={601:s.site,603:s.address,604:isoDate(s.date),605:first?first+' / Dabe Installations':'',608:findContact(s.notes)};
+  Object.keys(map).forEach(function(k){if(map[k]&&!A[k]){A[k]=map[k];AUTO[k]=1}});
+  if(!$('by').value&&first)$('by').value=first;
+  $('info').innerHTML='<div class="shc"><div class="shh"><span>From the shift</span><b>'+esc(s.ref)+'</b></div>'
+   +'<div class="shg"><div><small>Date</small>'+esc(s.date)+'</div><div><small>Time</small>'+esc(s.start?s.start+' to '+s.end:'')+'</div>'
+   +'<div><small>Project</small>'+esc(s.project)+'</div><div><small>Client</small>'+esc(s.client)+'</div>'
+   +'<div class="w"><small>Crew</small>'+esc(s.workers)+'</div>'
+   +(s.notes?'<div class="w"><small>Shift notes</small>'+esc(s.notes)+'</div>':'')+'</div></div>';
+  $('info').style.display='block'}
+var AUTO={};
+function startJob(){
+  ['ret','plc'].forEach(function(id){$(id).parentNode.style.display='none'});
+  cur={store:'',group:"Gibson's",address:'',run:'',team:'',installDate:''};kind='';setPage(1);
+  sid='s'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+  Q.forEach(function(q){if(q.today&&!A[q.id])A[q.id]=td()});
+  $('info').style.display='none';AUTO={};loadShift();fillFromShift();
+  ['prog','bar'].forEach(function(id){$(id).style.display=id==='prog'?'flex':'block'});
+  $('foot').style.display='block';render();
+}
 function clearStore(){setPage(1);cur=null;$('info').style.display='none';['prog','bar','foot'].forEach(function(id){$(id).style.display='none'});$('form').innerHTML=''}
 
 // ---- questions ----
 function vis(q){
+  if(q.unless&&A[q.unless])return false;
   if(q.only&&q.only.indexOf(kind)<0)return false;
   if(q.parent){var p=Q.filter(function(x){return x.id===q.parent})[0];return A[q.parent]===q.when&&vis(p)}
   return true;
 }
 function answered(q){
-  if(q.type==='photo'||q.type==='sign')return (P[q.id]||[]).length>=(q.min||1);
+  if(q.type==='photo'&&A[q.id]==='Not supplied')return true;
+  if(q.type==='photo')return (P[q.id]||[]).length>=(q.min||1)&&(!G()||(P[q.id]||[]).every(function(p){return String(p.desc||'').trim()}));
+  if(q.type==='sign')return (P[q.id]||[]).length>=(q.min||1);
   return A[q.id]&&String(A[q.id]).trim();
 }
 function render(){
@@ -466,25 +662,38 @@ function render(){
   if(two()&&PAGE===2)h+='<button type="button" class="pg2back" data-back="1">&larr; Back to the questions</button>';
   Q.filter(function(q){return vis(q)&&onPage(q)}).forEach(function(q){
     if(q.sec&&q.sec!==sec){sec=q.sec;h+='<div class="sec">'+sec+'</div>'}
-    h+='<div class="q'+(q.parent&&!q.top?' follow':'')+(q.isNew?' new':'')+'" id="q'+q.id+'">'+(q.isNew?'<span class="newtag">NEW</span>':'')+'<label class="t">'+esc(q.t)+(q.link?' <a href="'+esc(q.link.url)+'" target="_blank" rel="noopener">'+esc(q.link.text)+'</a>':'')+(q.req?' <span class="req">*</span>':'')+'</label>';
+    if(q.type==='skip'){h+='<div class="gnote">'+(A[q.id]?(q.s1||'This section was skipped as not applicable. '):(q.s0||'If this section is not applicable to this job, '))+'<button type="button" class="skipl" data-sk="'+q.id+'">'+(A[q.id]?(q.s1l||'Tap here to undo.'):(q.s0l||'tap here to skip it.'))+'</button></div>';return}
+    if(q.type==='info'){h+='<div class="gnote'+(q.warn?' warn':'')+'">'+esc(q.t)+'</div>';return}
+    h+='<div class="q'+(q.parent&&!q.top?' follow':'')+(q.isNew?' new':'')+'" id="q'+q.id+'">'+(q.isNew?'<span class="newtag">NEW</span>':'')+'<label class="t">'+esc(q.t)+(q.link?' <a href="'+esc(q.link.url)+'" target="_blank" rel="noopener">'+esc(q.link.text)+'</a>':'')+(q.req?' <span class="req">*</span>':'')+(AUTO[q.id]?' <span class="auto">From the shift</span>':'')+'</label>';
     if(q.type==='choice')h+='<div class="yn ch">'+q.opts.map(function(o){return '<button type="button" class="'+(A[q.id]===o?'on y':'')+'" data-a="'+q.id+'" data-v="'+esc(o)+'">'+esc(o)+'</button>'}).join('')+'</div>';
     if(q.type==='multi'){var sel=String(A[q.id]||'').split(', ').filter(String);h+='<div class="yn ch">'+q.opts.map(function(o){return '<button type="button" class="'+(sel.indexOf(o)>=0?'on y':'')+'" data-m="'+q.id+'" data-v="'+esc(o)+'">'+esc(o)+'</button>'}).join('')+'</div>'}
     if(q.type==='sign')h+='<div class="sig"><canvas data-s="'+q.id+'"></canvas><div class="sl"></div><div class="sh">Sign here with your finger</div><button type="button" class="sc" data-sc="'+q.id+'">Clear</button></div>';
-    if(q.type==='yn')h+='<div class="yn"><button type="button" class="'+(A[q.id]==='Yes'?'on y':'')+'" data-a="'+q.id+'" data-v="Yes">Yes</button><button type="button" class="'+(A[q.id]==='No'?'on n':'')+'" data-a="'+q.id+'" data-v="No">No</button></div>';
-    if(q.type==='text')h+=(q.long||q.parent)?'<textarea data-t="'+q.id+'">'+esc(A[q.id]||'')+'</textarea>':'<input type="text" data-t="'+q.id+'" value="'+esc(A[q.id]||'')+'">';
-    if(q.type==='photo'){
+    if(q.type==='dn')h+='<div class="yn">'+DN.map(function(v,i){return '<button type="button" class="'+(A[q.id]===v?'on '+(i?'n':'y'):'')+'" data-a="'+q.id+'" data-v="'+v+'">'+v+'</button>'}).join('')+'</div>';
+    if(q.type==='yn')h+='<div class="yn"><button type="button" class="'+(A[q.id]==='Yes'?(q.inv?'on n':'on y'):'')+'" data-a="'+q.id+'" data-v="Yes">Yes</button><button type="button" class="'+(A[q.id]==='No'?(q.inv?'on y':'on n'):'')+'" data-a="'+q.id+'" data-v="No">No</button></div>';
+    var NS=q.ns&&A[q.id]==='Not supplied';if(q.ns&&q.type==='text')h+='<div class="nsr">';
+    if(NS&&q.type==='text')h+='<input type="text" disabled value="Not supplied">';
+    else if(q.type==='text'&&q.date)h+='<input type="date" data-t="'+q.id+'" value="'+esc(A[q.id]||'')+'">';
+    else if(q.type==='text')h+=(q.long||q.parent)?'<textarea data-t="'+q.id+'"'+(q.ph?' placeholder="'+esc(q.ph)+'"':'')+'>'+esc(A[q.id]||'')+'</textarea>':'<input type="text" data-t="'+q.id+'" value="'+esc(A[q.id]||'')+'">';
+    if(q.ns&&q.type==='text')h+='<button type="button" class="nsb'+(NS?' on':'')+'" data-ns="'+q.id+'">Not supplied</button></div>';
+    if(q.type==='photo'&&NS)h+='<div class="nsr"><input type="text" disabled value="Not supplied"><button type="button" class="nsb on" data-ns="'+q.id+'">Not supplied</button></div>';
+    if(q.type==='photo'&&!NS){
       h+='<div class="ph">';
-      (P[q.id]||[]).forEach(function(p,i){h+='<div class="th'+(p.url?' ok':'')+'"><img src="'+p.thumb+'" alt=""><button type="button" data-rm="'+q.id+':'+i+'" aria-label="Remove photo">×</button></div>'});
-      h+='<label class="add"><b>+</b>Add photo<input type="file" accept="image/*" multiple data-p="'+q.id+'"></label></div>';
-      h+='<div class="hint">'+(q.hint?q.hint+' ':'')+((P[q.id]||[]).length?(P[q.id].length+' added'):'')+'</div>';
+      if(!G())(P[q.id]||[]).forEach(function(p,i){h+='<div class="th'+(p.url?' ok':'')+'"><img src="'+p.thumb+'" alt=""><button type="button" data-rm="'+q.id+':'+i+'" aria-label="Remove photo">×</button></div>'});
+      else (P[q.id]||[]).forEach(function(p,i){h+='<div class="pr"><div class="th'+(p.url?' ok':'')+'"><img src="'+p.thumb+'" alt=""><button type="button" data-rm="'+q.id+':'+i+'" aria-label="Remove photo">×</button></div><div class="pd"><label class="pdl">Photo description <span class="req">*</span></label><input type="text" class="'+(p.need&&!String(p.desc||'').trim()?'need':'')+'" placeholder="What are we looking at?" data-d="'+q.id+':'+i+'" value="'+esc(p.desc||'')+'"><span class="pst '+(p.st||'')+'" data-k="'+p.k+'">'+pst(p)+'</span></div></div>'});
+      if(q.ns)h+='<div class="nsr"><label class="add addn"><span><b>+</b> Add photo and description</span>'+(q.hint?'<small>'+esc(q.hint)+'</small>':'')+'<input type="file" accept="image/*" multiple data-p="'+q.id+'"></label><button type="button" class="nsb" data-ns="'+q.id+'">Not supplied</button></div></div>';
+      else h+='<label class="add"><b>+</b>'+(G()?'Add photo and description':'Add photo')+'<input type="file" accept="image/*" multiple data-p="'+q.id+'"></label></div>';
+      h+='<div class="hint">'+(q.hint&&!q.ns?q.hint+' ':'')+((P[q.id]||[]).length?(P[q.id].length+' added'):'')+'</div>';
     }
-    h+='<div class="msg">'+(q.min?'Please add at least '+q.min+' photos':'Please answer this question')+'</div></div>';
+    if(false)h+='<div class="nsp"><button type="button" class="nsb" data-ns="'+q.id+'">Not supplied</button></div>';
+    if((q.type==='yn'||q.type==='dn'||q.type==='choice')&&!q.nocm&&G())h+=cmBlock(q.id);
+    if(q.hint&&q.type!=='photo')h+='<div class="hint">'+esc(q.hint)+'</div>';
+    h+='<div class="msg">'+(q.type==='photo'?((P[q.id]||[]).length<(q.min||1)?'Please add '+(q.min>1?'at least '+q.min+' photos':'a photo'):'Please add a description for each photo'):'Please answer this question')+'</div></div>';
   });
   if(PROJECTS[PROJ].guide)h='<div style="margin:18px 14px 8px;text-align:center"><p style="margin:0 0 10px;font-weight:600;font-size:15px;line-height:1.4">Before you start, open the guide to see exactly what to do for this power audit.</p><a href="'+PROJECTS[PROJ].guide+'" target="_blank" rel="noopener" style="display:block;background:#0f7a55;color:#fff;padding:16px 12px 14px;border-radius:12px;text-decoration:none;box-shadow:0 4px 0 #0a5a3e,0 8px 16px rgba(0,0,0,.2)"><span style="display:block;font:700 24px Barlow Condensed,sans-serif;letter-spacing:.06em;text-transform:uppercase">Power Audit Installer Guide &#8250;</span><span style="display:block;font:600 14px Barlow,sans-serif;margin-top:4px">Tap here to open the guide</span></a></div>'+h;
   $('form').innerHTML=h;prog();initSig();
 }
 function prog(){
-  var req=Q.filter(function(q){return vis(q)&&q.req}),done=req.filter(answered).length;
+  var req=Q.filter(function(q){return vis(q)&&q.req&&q.type!=='info'}),done=req.filter(answered).length;
   var p=req.length?Math.round(done/req.length*100):0;
   $('pt').textContent=done+' of '+req.length+' required answered';$('pp').textContent=p+'%';$('pb').style.width=p+'%';
 }
@@ -506,27 +715,46 @@ function shrink(file){
     img.src=url;
   });
 }
+var PK=0,PN=0,CM={},TL={},OPENED=new Date().toISOString();
+function stamp(id){if(id==null||id==='')return;var t=new Date().toISOString();TL[id]=TL[id]||{first:t};TL[id].last=t}
+function cmBlock(id){var k='c'+id,ps=P[k]||[];
+  var op=!!CM[id],has=!!(A[k]||ps.length);
+  var h='<div class="cmw'+(op?' open':'')+'"><button type="button" class="cmt" data-cm="'+id+'">'+cmLab(op,has)+'</button><div class="cmx"><div class="cmi"><div class="cmb"><label class="pdl">Comment</label><textarea data-t="'+k+'" placeholder="Write your comment">'+esc(A[k]||'')+'</textarea><div class="ph">';
+  ps.forEach(function(p,i){h+='<div class="pr"><div class="th'+(p.url?' ok':'')+'"><img src="'+p.thumb+'" alt=""><button type="button" data-rm="'+k+':'+i+'" aria-label="Remove photo">×</button></div><div class="pd"><label class="pdl">Photo description <span class="req">*</span></label><input type="text" class="'+(p.need&&!String(p.desc||'').trim()?'need':'')+'" placeholder="What are we looking at?" data-d="'+k+':'+i+'" value="'+esc(p.desc||'')+'"><span class="pst '+(p.st||'')+'" data-k="'+p.k+'">'+pst(p)+'</span></div></div>'});
+  return h+'<label class="add"><b>+</b>Add photo and description (optional)<input type="file" accept="image/*" multiple data-p="'+k+'"></label></div></div></div></div></div>'}
+function cmLab(op,has){return op?'&minus; <span>Close comment</span>':'+ <span>'+(has?'View comment':'Add comment')+'</span>'}
+function pst(p){return p.st==='ok'?'Uploaded':p.st==='bad'?'Not uploaded yet, will retry':'Uploading…'}
+function setSt(p,st){p.st=st;var e=document.querySelector('.pst[data-k="'+p.k+'"]');if(e){e.className='pst '+st;e.textContent=pst(p)}var t=e&&e.closest('.pr');if(t)t.querySelector('.th').classList.toggle('ok',st==='ok')}
+function upPhoto(p){if(p.url)return Promise.resolve();if(p.pr)return p.pr;setSt(p,'');
+  var st=(cur&&cur.store)||A[601]||'Gibson job';
+  p.pr=(window.PREVIEW?new Promise(function(res){setTimeout(function(){res({url:'preview'})},1200)}):post({action:'checklistPhoto',store:st,data:p.data,n:++PN,note:p.desc||''}))
+   .then(function(j){p.url=j.url;setSt(p,'ok')}).catch(function(){setSt(p,'bad')}).then(function(){p.pr=null});
+  return p.pr}
 function addPhotos(id,files){
   var list=Array.prototype.slice.call(files);
   list.reduce(function(chain,f){return chain.then(function(){return shrink(f).then(function(d){
-    (P[id]=P[id]||[]).push({data:d.data,thumb:d.thumb,url:''});render();
+    var p={data:d.data,thumb:d.thumb,url:'',desc:'',k:'k'+(++PK)};(P[id]=P[id]||[]).push(p);render();if(G())upPhoto(p);
   }).catch(function(){})})},Promise.resolve());
 }
 
 // ---- events ----
-$('prj').addEventListener('change',function(){PROJ=this.value;Q=PROJECTS[PROJ].q;setHead();setPage(1);A={};P={};clearStore();fillRetailers();$('plc').innerHTML='<option value="">Choose a retailer first</option>';$('plc').disabled=true;});
+$('prj').addEventListener('change',function(){PROJ=this.value;Q=PROJECTS[PROJ].q;setHead();setPage(1);A={};P={};clearStore();['ret','plc'].forEach(function(id){$(id).parentNode.style.display=''});if(nostore()){startJob();return}fillRetailers();$('plc').innerHTML='<option value="">Choose a retailer first</option>';$('plc').disabled=true;});
 $('ret').addEventListener('change',function(){clearStore();A={};P={};if(this.value)fillPlaces(this.value);else{$('plc').innerHTML='<option value="">Choose a retailer first</option>';$('plc').disabled=true}});
 $('plc').addEventListener('change',function(){if(this.value==='')clearStore();else pick(+this.value)});
 $('by').addEventListener('input',saveDraft);
 $('form').addEventListener('click',function(e){
   var b=e.target.closest('button');if(!b)return;
-  if(b.dataset.a){A[b.dataset.a]=b.dataset.v;saveDraft();render()}
+  if(b.dataset.a){if(G()&&A[b.dataset.a]===b.dataset.v)delete A[b.dataset.a];else A[b.dataset.a]=b.dataset.v;saveDraft();render()}
   if(b.dataset.m){var mid=b.dataset.m,sel=String(A[mid]||'').split(', ').filter(String),k=sel.indexOf(b.dataset.v);if(k<0)sel.push(b.dataset.v);else sel.splice(k,1);A[mid]=sel.join(', ');saveDraft();render()}
+  if(b.dataset.ns){var ni=b.dataset.ns;if(A[ni]==='Not supplied')delete A[ni];else{A[ni]='Not supplied';delete AUTO[ni];delete P[ni]}saveDraft();render();return}
+  if(b.dataset.cm){var ci=b.dataset.cm,w=b.closest('.cmw');CM[ci]=!CM[ci];if(w)w.classList.toggle('open',CM[ci]);b.innerHTML=cmLab(CM[ci],!!(A['c'+ci]||(P['c'+ci]||[]).length));
+    if(CM[ci]){var ta=w&&w.querySelector('textarea');if(ta)setTimeout(function(){try{ta.focus({preventScroll:true})}catch(_){ta.focus()}},320)}return}
+  if(b.dataset.sk){var sq=Q.filter(function(x){return x.id==b.dataset.sk})[0];if(A[b.dataset.sk])delete A[b.dataset.sk];else A[b.dataset.sk]=(sq&&sq.val)||'N/A';saveDraft();render();return}
   if(b.dataset.sc){delete P[b.dataset.sc];render();return}
   if(b.dataset.back){setPage(1);render();window.scrollTo(0,0);return}
   if(b.dataset.rm){var s=b.dataset.rm.split(':');P[s[0]].splice(+s[1],1);render()}
 });
-$('form').addEventListener('input',function(e){var t=e.target.dataset&&e.target.dataset.t;if(t){A[t]=e.target.value;var m=e.target.closest('.q');if(m)m.classList.remove('err');saveDraft();prog()}});
+$('form').addEventListener('input',function(e){if(e.target.dataset&&e.target.dataset.t&&AUTO[e.target.dataset.t]){delete AUTO[e.target.dataset.t];var tg=e.target.closest('.q').querySelector('.auto');if(tg)tg.remove()}var dd=e.target.dataset&&e.target.dataset.d;if(dd){var z=dd.split(':'),ph=(P[z[0]]||[])[+z[1]];if(ph){ph.desc=e.target.value;var m0=e.target.closest('.q');if(m0)m0.classList.remove('err');prog()}return}var t=e.target.dataset&&e.target.dataset.t;if(t){A[t]=e.target.value;var m=e.target.closest('.q');if(m)m.classList.remove('err');saveDraft();prog()}});
 $('form').addEventListener('change',function(e){var p=e.target.dataset&&e.target.dataset.p;if(p){addPhotos(p,e.target.files);e.target.value=''}});
 
 // ---- submit ----
@@ -541,22 +769,39 @@ $('go').addEventListener('click',function(){
   Q.filter(function(q){return vis(q)&&onPage(q)}).forEach(function(q){var el=$('q'+q.id);if(!el)return;var bad=q.req&&!answered(q);el.classList.toggle('err',!!bad);if(bad&&!first)first=el});
   if(!$('by').value.trim()){if(PAGE===2){setPage(1);render()}$('by').focus();say('Please enter your name.',true);return}
   if(first){first.scrollIntoView({behavior:'smooth',block:'center'});say('Some required questions still need an answer.',true);return}
-  if(two()&&PAGE===1){setPage(2);render();say('');window.scrollTo(0,0);return}
+  if(two()&&PAGE===1){Q.forEach(function(q){if(q.fromBy&&!A[q.id])A[q.id]=$('by').value.trim()});setPage(2);render();say('');window.scrollTo(0,0);return}
+  if(window.PREVIEW){$('main').style.display='none';$('done').style.display='block';$('donetxt').textContent='Preview only. Nothing was uploaded or sent. On the live page this saves the report and photos for '+(A[601]||'this job')+'.';
+    var fm=function(iso){return new Date(iso).toLocaleTimeString('en-AU',{hour:'numeric',minute:'2-digit',second:'2-digit',timeZone:'Australia/Melbourne'})};
+    var lab=function(k){var m=/^c(\d+)$/.exec(k),q=Q.filter(function(x){return x.id==(m?m[1]:k)})[0];return (q?q.t:k)+(m?' (comment)':'')};
+    var rows=Object.keys(TL).sort(function(a,b){return TL[a].first<TL[b].first?-1:1}).map(function(k){return '<tr><td>'+esc(lab(k))+'</td><td>'+fm(TL[k].first)+'</td><td>'+(TL[k].last!==TL[k].first?fm(TL[k].last):'')+'</td></tr>'}).join('');
+    var tl=document.getElementById('tlog');if(!tl){tl=document.createElement('div');tl.id='tlog';$('done').insertBefore(tl,$('again'))}
+    tl.innerHTML='<h3>Time log (only you see this)</h3><p>Form opened '+fm(OPENED)+' · Submitted '+fm(new Date().toISOString())+'</p><table><thead><tr><th>Question</th><th>First answered</th><th>Last changed</th></tr></thead><tbody>'+(rows||'<tr><td colspan=3>No answers yet</td></tr>')+'</tbody></table>';window.scrollTo(0,0);return}
+  if(nostore()){cur.store=A[601]||'Gibson job';cur.address=A[603]||'';cur.installDate=A[604]||'';cur.run=A[602]||''}
   busy=true;$('go').disabled=true;say('Uploading…');
-  var jobs=[];Object.keys(P).forEach(function(id){if(vis(Q.filter(function(q){return q.id==+id})[0]))P[id].forEach(function(p){if(!p.url)jobs.push(p)})});
+  var jobs=[];Object.keys(P).forEach(function(id){var qq=Q.filter(function(q){return q.id==String(id).replace(/^c/,'')})[0];if(qq&&vis(qq))P[id].forEach(function(p){if(!p.url)jobs.push(p)})});
   var n=0,total=jobs.length;
   jobs.reduce(function(chain,p){return chain.then(function(){n++;say('Uploading photo '+n+' of '+total+'…');
-    return post({action:'checklistPhoto',store:cur.store,data:p.data,n:n}).then(function(j){p.url=j.url;render()})})},Promise.resolve())
+    return (p.pr||Promise.resolve()).then(function(){if(p.url)return;return post({action:'checklistPhoto',store:cur.store,data:p.data,n:n,note:p.desc||''}).then(function(j){p.url=j.url;setSt(p,'ok')})})})},Promise.resolve())
   .then(function(){
     say('Saving checklist…');
-    var ans={},photos={};
+    var ans={},photos={},notes={};
+
     Q.filter(vis).forEach(function(q){
-      if(q.type==='photo'||q.type==='sign'){var u=(P[q.id]||[]).map(function(p){return p.url});photos[q.id]=u;ans[q.id]=u.length+' photo'+(u.length===1?'':'s')}
+      if(q.type==='photo'||q.type==='sign'){var u=(P[q.id]||[]).map(function(p){return p.url});photos[q.id]=u;ans[q.id]=u.length+' photo'+(u.length===1?'':'s');if(A[q.id]==='Not supplied')ans[q.id]='Not supplied';if(q.type==='photo')notes[q.id]=(P[q.id]||[]).map(function(p){return p.desc||''})}
       else if(A[q.id]!=null)ans[q.id]=A[q.id];
     });
+    var QL=Q.map(function(q){return {id:q.id,label:q.t,type:q.type}});
+    if(G()){QL=[];var fmt=function(iso){try{return new Date(iso).toLocaleString('en-AU',{day:'2-digit',month:'2-digit',hour:'numeric',minute:'2-digit',second:'2-digit',timeZone:'Australia/Melbourne'})}catch(e){return iso}};
+      if(SHIFT){[['JOB','Job ref',SHIFT.ref],['SHIFT','Shift time',(SHIFT.date||'')+' '+(SHIFT.start?SHIFT.start+' to '+SHIFT.end:'')],['CREW','Crew',SHIFT.workers]].forEach(function(x){QL.push({id:x[0],label:x[1],type:'text'});ans[x[0]]=String(x[2]||'').trim()})}
+      Q.forEach(function(q){QL.push({id:q.id,label:q.t,type:q.type});
+        if(q.type==='photo'&&vis(q)){QL.push({id:'D'+q.id,label:'Photo descriptions: '+q.t,type:'text'});ans['D'+q.id]=(P[q.id]||[]).map(function(p,i){return (i+1)+'. '+(p.desc||'')}).join('\n')}
+        if((q.type==='yn'||q.type==='dn'||q.type==='choice')&&!q.nocm){QL.push({id:'C'+q.id,label:'Comment: '+q.t,type:'text'});QL.push({id:'CP'+q.id,label:'Comment photos: '+q.t,type:'photo'});
+          if(vis(q)){var k='c'+q.id;if(A[k])ans['C'+q.id]=A[k];if((P[k]||[]).length){photos['CP'+q.id]=P[k].map(function(p){return p.url});ans['CP'+q.id]=P[k].map(function(p,i){return (i+1)+'. '+(p.desc||'')}).join('\n')}}}});
+      QL.push({id:'TIME',label:'Time log (internal)',type:'text'});
+      ans.TIME='Opened '+fmt(OPENED)+'; submitted '+fmt(new Date().toISOString())+'\n'+Object.keys(TL).sort(function(a,b){return TL[a].first<TL[b].first?-1:1}).map(function(k){return k+': '+fmt(TL[k].first)+(TL[k].last!==TL[k].first?' (last '+fmt(TL[k].last)+')':'')}).join('\n')}
     return post({action:'checklist',submissionId:sid,store:cur.store,retailer:cur.group,address:cur.address,run:cur.run,
-      installer:$('by').value.trim(),installDate:cur.installDate,answers:ans,photos:photos,
-      project:PROJ==='beauty'?'':PROJECTS[PROJ].name,questions:PROJ==='beauty'?undefined:Q.map(function(q){return {id:q.id,label:q.t,type:q.type}})});
+      installer:$('by').value.trim(),installDate:cur.installDate,answers:ans,photos:photos,photoNotes:notes,
+      project:PROJ==='beauty'?'':PROJECTS[PROJ].name,questions:PROJ==='beauty'?undefined:QL});
   }).then(function(){
     lsDel('cl-draft');
     $('main').style.display='none';$('done').style.display='block';
@@ -568,10 +813,20 @@ $('go').addEventListener('click',function(){
 });
 $('again').addEventListener('click',function(){
   A={};P={};cur=null;$('done').style.display='none';$('main').style.display='block';
+  if(nostore()){A={};P={};startJob();window.scrollTo(0,0);return}
   clearStore();fillRetailers();$('ret').value='';$('plc').innerHTML='<option value="">Choose a retailer first</option>';$('plc').disabled=true;say('');window.scrollTo(0,0);
 });
 
 loadStores();
+$('form').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var d=b.dataset;stamp(d.a||d.ns||d.sk||d.m||(d.rm&&d.rm.split(':')[0]))},true);
+$('form').addEventListener('input',function(e){var d=e.target.dataset||{};stamp(d.t||(d.d&&d.d.split(':')[0]))},true);
+$('form').addEventListener('change',function(e){var d=e.target.dataset||{};stamp(d.p)},true);
+$('form').addEventListener('pointerup',function(e){var d=e.target.dataset||{};if(d.s)stamp(d.s)},true);
+function flagDesc(t){Array.prototype.forEach.call(document.querySelectorAll('.pd input[data-d]'),function(i){var box=i.closest('.cmb')||i.closest('.q');if(!i.value.trim()&&!(box&&box.contains(t))){i.classList.add('need');var z=i.dataset.d.split(':'),ph=(P[z[0]]||[])[+z[1]];if(ph)ph.need=1}else if(i.value.trim())i.classList.remove('need')})}
+document.addEventListener('focusin',function(e){flagDesc(e.target)});document.addEventListener('pointerdown',function(e){flagDesc(e.target)});
+$('form').addEventListener('input',function(e){if(e.target.dataset&&e.target.dataset.d&&e.target.value.trim())e.target.classList.remove('need')});
+var pj=$('pvjob');if(pj&&window.SHIFTS){pj.innerHTML=window.SHIFTS.map(function(r){return '<option value="'+esc(r[0])+'">'+esc(r[0]+' · '+r[1]+' · '+r[7])+'</option>'}).join('');
+  pj.addEventListener('change',function(){window.JOBPICK=this.value;A={};P={};$('by').value='';if(nostore())startJob()})}
 })();
 </script><script>
 /* App header: team, installer, store, back link (5 Nov 2026) */
